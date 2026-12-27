@@ -7,7 +7,7 @@ An add-on for GTA San Andreas. It is part of [my custom GTA San Andreas mod set]
 ## What you need
 
 - GTA San Andreas **1.0 US** (`gta_sa.exe`). Other versions have other addresses, and Steam and Rockstar copies must be downgraded first.
-- [Mod Loader](https://github.com/thelink2012/modloader) and an ASI loader.
+- [Mod Loader](https://github.com/thelink2012/modloader) and an [ASI loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader).
 - The original files of the mods in the list below. They belong to their authors and are not in this repository, and neither is `changes.h`, which is made from them.
 
 ## Install
@@ -45,7 +45,7 @@ Run these from the folder of the tests. No test starts the game.
 - `test_changes.exe <list>` compares every file, plugin and streamed script with our changed version.
 - `test_caller.exe <add-on> <list>` puts a stand-in for Mod Loader between the add-on and Windows.
 - `test_game.exe <add-on> <gta_sa.exe> <list> <V_HUD_by_DK22Pac.asi>` runs the code of the game that loads the dance script,
-  and the code of GTA V HUD that reads `controls.dat`. Start it in a folder with a copy of the HUD, as the comment in
+  and the code of [GTA V HUD](https://www.mixmods.com.br/2019/04/gta-v-hud-by-dk22pac-next-gen-old-gen/) that reads `controls.dat`. Start it in a folder with a copy of the HUD, as the comment in
   `test_game.c` says.
 
 ## Build
