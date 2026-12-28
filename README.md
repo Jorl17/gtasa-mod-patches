@@ -1,6 +1,6 @@
 # Mod Patches
 
-Applies small changes to other people's mods while the game loads them. The files of those mods stay as their authors made them. **You cannot install it from this repository alone.** The changes themselves are made from files of other authors, so they are not here. If you are a modder, you can use the code for your own changes.
+Small changes to mods by other people, made while the game loads them. The files of those mods stay as their authors made them. **You cannot install it from this repository alone.** The changes themselves are made from files of other authors, so they are not here. If you are a modder, you can use the code for your own changes.
 
 This is one part of [my custom GTA San Andreas mod set](https://github.com/Jorl17/gtasa-mods), the way in which I play the game.
 
@@ -41,8 +41,8 @@ A plugin that opens one of the `script` files must be in the table `HOSTS` in `m
 ## How it works
 
 - **Files that a mod opens.** We replace the function that opens files in the import table of the plugins in `HOSTS`. For a file from the list, we return a temporary file with the changes. Windows deletes it when it is closed.
-- **Plugins.** We change the bytes in memory. For a plugin that is loaded after ours, we do this when Windows has loaded the file and before any of its code runs.
-- **Scripts of the game.** The game loads some scripts from `script.img` when it needs them, for example the one for dancing. We change the copy in memory each time.
+- **Plugins.** We change the bytes in memory. For a plugin that is loaded after ours, we do this when Windows has loaded the file and before any code of that file runs.
+- **Scripts of the game.** Some scripts are loaded from `script.img` only when they are necessary, for example the one for dancing. We change the copy in memory each time.
 
 We change a file only when its checksum is that of the original, a plugin only when its build time and all old bytes match, and a script of the game only when all old bytes match. A newer version of a mod stays as it is.
 
